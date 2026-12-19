@@ -8,6 +8,8 @@ COPY services/api/src ./src
 RUN npm run build && npm prune --omit=dev
 
 FROM node:22-alpine
+# Correctifs de sécurité Alpine publiés depuis l'image de base (busybox, etc.).
+RUN apk upgrade --no-cache
 ENV NODE_ENV=production PORT=3000 CONTENT_DIR=/app/content
 WORKDIR /app
 COPY --from=build /app/services/api/node_modules ./node_modules
