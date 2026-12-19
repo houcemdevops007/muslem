@@ -8,8 +8,11 @@ COPY services/api/src ./src
 RUN npm run build && npm prune --omit=dev
 
 FROM node:22-alpine
-# Correctifs de sécurité Alpine publiés depuis l'image de base (busybox, etc.).
-RUN apk upgrade --no-cache
+# Correctifs Alpine publiés depuis l'image de base, et retrait de npm/corepack :
+# l'API tourne avec `node` seul, npm ne ferait qu'élargir la surface d'attaque.
+RUN apk upgrade --no-cache \
+ && rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+           /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack
 ENV NODE_ENV=production PORT=3000 CONTENT_DIR=/app/content
 WORKDIR /app
 COPY --from=build /app/services/api/node_modules ./node_modules
