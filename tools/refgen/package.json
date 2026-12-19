@@ -1,0 +1,8 @@
+{
+  "name": "@muslem/refgen",
+  "private": true,
+  "type": "module",
+  "description": "Horaires de référence (adhan-js) utilisés par apps/mobile/test/prayer_service_test.dart",
+  "scripts": { "gen": "TZ=UTC node gen.mjs" },
+  "devDependencies": { "adhan": "4.4.6" }
+}

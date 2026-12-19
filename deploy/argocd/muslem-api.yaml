@@ -1,0 +1,20 @@
+# Déploiement GitOps de l'API : Argo CD suit la branche main et le chart du dépôt.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: muslem-api
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/houcemdevops007/muslem.git
+    targetRevision: main
+    path: deploy/helm/muslem-api
+    helm:
+      valueFiles: [values.yaml]
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: muslem
+  syncPolicy:
+    automated: { prune: true, selfHeal: true }
+    syncOptions: [CreateNamespace=true]

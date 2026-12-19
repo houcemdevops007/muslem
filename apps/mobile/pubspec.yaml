@@ -1,0 +1,61 @@
+name: muslem
+description: "MUSLEM — رفيق المسلم في حياته اليومية. Application gratuite, sans publicité ni abonnement."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  # Calcul local des horaires de prière et de la Qibla (MIT, batoulapps).
+  adhan: ^2.0.0+1
+  # Calendrier hégirien (Umm al-Qura).
+  hijri: ^3.0.0
+  flutter_compass: ^0.8.1
+  geolocator: ^13.0.2
+  shared_preferences: ^2.3.3
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
+  flutter_timezone: ^3.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/data/
+
+  fonts:
+    # Interface latine
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf
+    # Interface arabe
+    - family: NotoSansArabic
+      fonts:
+        - asset: assets/fonts/NotoSansArabic.ttf
+    # Lecture longue en arabe
+    - family: NotoNaskhArabic
+      fonts:
+        - asset: assets/fonts/NotoNaskhArabic.ttf
+    # Contenus religieux (Adhkar, Douaa)
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Regular.ttf
+        - asset: assets/fonts/Amiri-Bold.ttf
+          weight: 700
+    # Texte du Mushaf
+    - family: AmiriQuran
+      fonts:
+        - asset: assets/fonts/AmiriQuran-Regular.ttf

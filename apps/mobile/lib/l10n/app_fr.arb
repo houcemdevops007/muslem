@@ -1,0 +1,230 @@
+{
+  "@@locale": "fr",
+  "appName": "MUSLEM",
+  "sloganFr": "Votre compagnon musulman au quotidien, gratuit pour tous.",
+  "sloganAr": "رفيق المسلم في حياته اليومية — مجاني للجميع",
+  "languageFrench": "Français",
+  "languageArabic": "العربية",
+  "freeForAllBilingual": "100 % gratuit — Sans publicité — Sans abonnement\nمجاني بالكامل — بدون إعلانات — بدون اشتراكات",
+  "navHome": "Accueil",
+  "navQuran": "Coran",
+  "navPrayer": "Prière",
+  "navAdhkar": "Adhkar",
+  "navMore": "Plus",
+  "modulePrayerTimes": "Horaires de prière",
+  "moduleQuran": "Saint Coran",
+  "moduleAdhkar": "Adhkar",
+  "moduleDouaa": "Invocations",
+  "moduleQibla": "Direction de la Qibla",
+  "moduleTasbih": "Compteur de Tasbih",
+  "moduleHijri": "Calendrier hégirien",
+  "moduleSettings": "Paramètres",
+  "moduleAbout": "À propos",
+  "greeting": "Assalamu alaykum",
+  "quickAccess": "Accès rapide",
+  "continueReading": "Reprendre la lecture",
+  "verseOfTheDay": "Verset du jour",
+  "verseReference": "Sourate {surah}, verset {verse}",
+  "@verseReference": {
+    "placeholders": {
+      "surah": {
+        "type": "String"
+      },
+      "verse": {
+        "type": "String"
+      }
+    }
+  },
+  "loadError": "Impossible de charger ce contenu.",
+  "prayerFajr": "Fajr",
+  "prayerSunrise": "Chourouk",
+  "prayerDhuhr": "Dhohr",
+  "prayerAsr": "Asr",
+  "prayerMaghrib": "Maghrib",
+  "prayerIsha": "Icha",
+  "nextPrayer": "Prochaine prière",
+  "inDuration": "dans {duration}",
+  "@inDuration": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "today": "Aujourd’hui",
+  "previousDay": "Jour précédent",
+  "nextDay": "Jour suivant",
+  "location": "Lieu",
+  "calculationMethod": "Méthode de calcul",
+  "prayerTimesLocalNote": "Horaires calculés sur votre appareil, sans connexion. Vérifiez-les avec votre mosquée locale.",
+  "asrMethod": "Calcul de l’Asr",
+  "asrStandard": "Majoritaire (Chafiite, Malikite, Hanbalite)",
+  "asrHanafi": "Hanafite",
+  "prayerReminders": "Rappels de prière",
+  "prayerRemindersHint": "Notification à l’heure de chaque prière, planifiée sur l’appareil.",
+  "notificationChannelName": "Horaires de prière",
+  "notificationChannelDescription": "Rappels à l’heure de chaque prière",
+  "notificationPrayerBody": "C’est l’heure de la prière du {prayer}.",
+  "@notificationPrayerBody": {
+    "placeholders": {
+      "prayer": {
+        "type": "String"
+      }
+    }
+  },
+  "methodMwl": "Ligue islamique mondiale (18°/17°)",
+  "methodUoif": "UOIF — France (12°/12°)",
+  "methodEgyptian": "Autorité égyptienne",
+  "methodKarachi": "Université de Karachi",
+  "methodUmmAlQura": "Umm al-Qura, La Mecque",
+  "methodDubai": "Dubaï",
+  "methodQatar": "Qatar",
+  "methodKuwait": "Koweït",
+  "methodIsna": "ISNA — Amérique du Nord",
+  "methodSingapore": "Singapour",
+  "methodTurkey": "Diyanet — Turquie",
+  "methodMoonsighting": "Moonsighting Committee",
+  "locationTitle": "Choisir le lieu",
+  "locationPrivacy": "Votre position sert uniquement au calcul sur l’appareil. Elle n’est jamais envoyée.",
+  "locationUseDevice": "Utiliser ma position",
+  "locationSearchCity": "Rechercher une ville",
+  "locationCurrent": "Ma position",
+  "locationError": "Position indisponible. Choisissez une ville dans la liste.",
+  "locationNeededTitle": "Où êtes-vous ?",
+  "locationNeededBody": "Choisissez votre ville pour calculer les horaires de prière et la Qibla.",
+  "locationChoose": "Choisir le lieu",
+  "locationNotSet": "Non défini",
+  "qiblaBearing": "Qibla : {degrees}° depuis le nord",
+  "@qiblaBearing": {
+    "placeholders": {
+      "degrees": {
+        "type": "String"
+      }
+    }
+  },
+  "qiblaCalibrate": "Faites un 8 avec le téléphone pour calibrer la boussole.",
+  "qiblaTurn": "Tournez-vous jusqu’à aligner l’aiguille vers le haut.",
+  "qiblaAligned": "Vous êtes face à la Qibla.",
+  "qiblaNoSensor": "Pas de boussole sur cet appareil : utilisez l’angle indiqué.",
+  "searchSurah": "Nom ou numéro de sourate",
+  "meccan": "Mecquoise",
+  "medinan": "Médinoise",
+  "surahInfo": "{type} • {count} versets",
+  "@surahInfo": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "bookmarkSaved": "Marque-page enregistré",
+  "longPressToBookmark": "Appui long sur un verset pour y placer le marque-page.",
+  "contentReviewPending": "Textes en cours de validation par le comité scientifique.",
+  "searchDouaa": "Rechercher une invocation",
+  "itemCount": "{count, plural, =1{1 texte} other{{count} textes}}",
+  "@itemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tapToCount": "Touchez pour compter",
+  "reset": "Remettre à zéro",
+  "sourceLabel": "Source : {source}",
+  "@sourceLabel": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "tasbihNoGoal": "Libre",
+  "tasbihRounds": "Tours terminés : {rounds}",
+  "@tasbihRounds": {
+    "placeholders": {
+      "rounds": {
+        "type": "String"
+      }
+    }
+  },
+  "tasbihTapAnywhere": "Touchez n’importe où sur l’écran",
+  "tasbihTotal": "Total : {total}",
+  "@tasbihTotal": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "hijriMonth1": "Mouharram",
+  "hijriMonth2": "Safar",
+  "hijriMonth3": "Rabi al-Awwal",
+  "hijriMonth4": "Rabi ath-Thani",
+  "hijriMonth5": "Joumada al-Oula",
+  "hijriMonth6": "Joumada ath-Thania",
+  "hijriMonth7": "Rajab",
+  "hijriMonth8": "Chaabane",
+  "hijriMonth9": "Ramadan",
+  "hijriMonth10": "Chawwal",
+  "hijriMonth11": "Dhou al-Qi’da",
+  "hijriMonth12": "Dhou al-Hijja",
+  "hijriDate": "{day} {month} {year} H",
+  "@hijriDate": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "upcomingEvents": "Prochains événements",
+  "eventNewYear": "Nouvel an hégirien",
+  "eventAshura": "Achoura",
+  "eventRamadan": "Début du Ramadan",
+  "eventEidFitr": "Aïd al-Fitr",
+  "eventArafah": "Jour de Arafat",
+  "eventEidAdha": "Aïd al-Adha",
+  "inDays": "{count, plural, =0{Aujourd’hui} =1{Demain} other{Dans {count} jours}}",
+  "@inDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dateConverter": "Convertir une date",
+  "hijriNote": "Calendrier Umm al-Qura. Les dates religieuses dépendent de l’observation du croissant : ajustez dans les paramètres selon l’annonce locale.",
+  "hijriAdjustment": "Ajustement de la date",
+  "hijriAdjustmentHint": "En jours, selon l’annonce de votre pays",
+  "decrease": "Diminuer",
+  "increase": "Augmenter",
+  "settingsLanguage": "Langue de l’interface",
+  "settingsContentArabicOnly": "Le Coran, les Adhkar, les invocations et les hadiths restent toujours en arabe.",
+  "settingsArabicDigits": "Chiffres arabes orientaux",
+  "settingsAppearance": "Apparence",
+  "themeSystem": "Système",
+  "themeLight": "Clair",
+  "themeDark": "Sombre",
+  "settingsQuranFontSize": "Taille du texte coranique",
+  "settingsPrayer": "Prière",
+  "settingsPrivacy": "Confidentialité",
+  "privacySummary": "Aucun compte obligatoire, aucune publicité, aucun traceur. Vos réglages, votre lieu et vos compteurs restent sur cet appareil.",
+  "aboutMissionTranslation": "Au nom d’Allah, le Tout Miséricordieux, le Très Miséricordieux.\n\nL’application MUSLEM a été développée pour la face d’Allah, dans le but de servir les musulmans à travers le monde et de faciliter la pratique des actes d’adoration et l’apprentissage de l’islam.\n\nTous les services de l’application sont gratuits, sans publicité ni abonnement payant.\n\nNous demandons à Allah d’accepter cette œuvre, d’en faire une aumône continue (sadaqa jariya) et d’en faire profiter les musulmans partout dans le monde.\n\nÔ Allah, accepte cela de notre part, Tu es Celui qui entend tout et qui sait tout.",
+  "aboutCommitments": "Nos engagements",
+  "aboutCommitmentsBody": "100 % gratuit, sans publicité, sans abonnement, sans achat intégré. Aucune exploitation commerciale des données.",
+  "aboutSources": "Sources et licences",
+  "aboutFonts": "Polices",
+  "aboutFontsBody": "Amiri, Amiri Quran, Noto Naskh Arabic, Noto Sans Arabic, Inter — SIL Open Font License",
+  "aboutReportError": "Signaler une erreur dans un contenu",
+  "aboutReportErrorBody": "Toute erreur est vérifiée par le comité scientifique.",
+  "aboutLicenses": "Licences des logiciels libres"
+}

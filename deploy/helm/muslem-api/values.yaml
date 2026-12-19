@@ -1,0 +1,28 @@
+image:
+  repository: ghcr.io/houcemdevops007/muslem-api
+  tag: "0.1.0"
+  pullPolicy: IfNotPresent
+
+replicaCount: 2
+
+# Sobriété : l'API ne sert que des fichiers en mémoire.
+resources:
+  requests: { cpu: 50m, memory: 96Mi }
+  limits: { cpu: 500m, memory: 256Mi }
+
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 6
+  targetCPUUtilizationPercentage: 70
+
+service:
+  port: 80
+
+ingress:
+  enabled: true
+  className: traefik
+  host: api.muslem.example
+  tls:
+    enabled: true
+    clusterIssuer: letsencrypt

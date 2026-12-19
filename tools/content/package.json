@@ -1,0 +1,16 @@
+{
+  "name": "@muslem/content-tools",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Génération et contrôle des contenus religieux (arabe uniquement) de MUSLEM",
+  "type": "module",
+  "scripts": {
+    "build": "node build-content.mjs",
+    "verify": "node build-content.mjs --verify",
+    "check-i18n": "node check-i18n.mjs ../../apps/mobile/lib/l10n ../../apps/mobile/lib"
+  },
+  "devDependencies": {
+    "quran-json": "3.1.2",
+    "@kazishariar/hisnul-muslim-data": "1.0.3"
+  }
+}
